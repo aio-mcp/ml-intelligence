@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="sdk/AioMcp.MlIntelligence.Sdk/AioMcp.MlIntelligence.Sdk.csproj" />
+  <Project Path="AioMcp.Plugins.MlIntelligence.csproj" />
+  <Project Path="tests/AioMcp.Plugins.MlIntelligence.Tests/AioMcp.Plugins.MlIntelligence.Tests.csproj" />
+</Solution>

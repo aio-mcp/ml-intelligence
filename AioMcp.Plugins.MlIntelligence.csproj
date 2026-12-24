@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <RootNamespace>AioMcp.Plugins.MlIntelligence</RootNamespace>
+        <AssemblyName>AioMcp.Plugins.MlIntelligence</AssemblyName>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <PackageId>AioMcp.Plugins.MlIntelligence</PackageId>
+        <Version>1.0.0</Version>
+        <Title>AIO ML Intelligence (AI Container)</Title>
+        <Description>Root AI container plugin for AIO MCP: shared AI project lifecycle, experiment history, background training job orchestration, observability on the core event bus, hardware discovery, external resource search contracts, artifact management, deployment guidance and general AI development skills. Specialist AI disciplines are delivered by separate sub-plugins built on the shared SDK.</Description>
+        <Authors>aio-plugins</Authors>
+        <Company>aio-mcp</Company>
+        <Product>AIO ML Intelligence</Product>
+        <PackageTags>aio;mcp;ai;ml;machine-learning;ai-container;experiments;training;jobs;telemetry;observability;skills;plugin;sdk</PackageTags>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <FileVersion>1.0.0.0</FileVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Remove="tests\**\*.cs" />
+        <Compile Remove="sdk\**\*.cs" />
+        <EmbeddedResource Include="Skills\Content\*.md" />
+        <InternalsVisibleTo Include="AioMcp.Plugins.MlIntelligence.Tests" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Include="aio.plugin.json" CopyToOutputDirectory="PreserveNewest" Pack="true" PackagePath="lib/net10.0" />
+        <None Include="README.md" Pack="true" PackagePath="\" Link="README.md" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Using Include="AIO.Sdk" />
+        <PackageReference Include="AIO.Sdk" Version="0.0.9" />
+        <ProjectReference Include="sdk\AioMcp.MlIntelligence.Sdk\AioMcp.MlIntelligence.Sdk.csproj" />
+    </ItemGroup>
+
+</Project>

@@ -1,0 +1,61 @@
+{
+  "id": "aio.ml-intelligence",
+  "name": "AIO ML Intelligence (AI Container)",
+  "version": "1.0.0",
+  "description": "Root AI container plugin for AIO MCP. Provides the framework-agnostic shared AI SDK, AI project lifecycle management, experiment history, background training job orchestration with independent lifetimes, structured lifecycle and telemetry events on the core event bus, hardware discovery, external resource search with pagination, dataset provenance, model artifact management, deployment guidance, observability contracts, framework registration and selection (vendor plugins register PyTorch, TensorFlow, ONNX or their own runtime), and general AI development fundamentals skills. Specialist AI disciplines are delivered by separate sub-plugins built on the SDK; the root container implements no model training, framework integrations, vendor APIs or cloud provisioning.",
+  "publisher": "aio-plugins",
+  "sdkVersion": "1.0.0",
+  "entryAssembly": "AioMcp.Plugins.MlIntelligence.dll",
+  "entryType": "AioMcp.Plugins.MlIntelligence.MlIntelligencePlugin",
+  "permissions": [
+    "FileSystemRead",
+    "FileSystemWrite"
+  ],
+  "contributions": {
+    "categories": [
+      "ai.development",
+      "ai.development.fundamentals"
+    ],
+    "capabilities": [
+      "ai.project.create",
+      "ai.project.get",
+      "ai.project.update",
+      "ai.project.list",
+      "ai.discipline.list",
+      "ai.framework.list",
+      "ai.extension.list",
+      "ai.dataset.add",
+      "ai.dataset.status.set",
+      "ai.dataset.list",
+      "ai.artifact.register",
+      "ai.artifact.list",
+      "ai.experiment.create",
+      "ai.experiment.get",
+      "ai.experiment.list",
+      "ai.experiment.compare",
+      "ai.training.submit",
+      "ai.training.status",
+      "ai.training.telemetry",
+      "ai.training.control",
+      "ai.training.list",
+      "ai.evaluation.run",
+      "ai.benchmark.run",
+      "ai.hardware.discover",
+      "ai.deployment.guidance",
+      "ai.resource.search",
+      "ai.resource.inspect"
+    ],
+    "skills": [
+      "ai-development-fundamentals",
+      "ai-project-architecture",
+      "ai-guided-development",
+      "ai-dataset-quality",
+      "ai-experiment-design",
+      "ai-training-fundamentals",
+      "ai-evaluation-fundamentals",
+      "ai-hardware-and-resources",
+      "ai-experiment-reproducibility",
+      "ai-artifacts-and-deployment"
+    ]
+  }
+}
